@@ -1,0 +1,18 @@
+{
+  "utxoRef": {
+    "id": "328d16ac5705c1052efdbe04e7edca4287620e1e751aff4f9882d0b465547494",
+    "index": 1
+  },
+  "resolved": {
+    "address": "addr_test1qrfdcnal94vthpdlegg3p99l7ksj85xw83dkdp96kjm6lhh4c34dc2ryd9dgsh4rpylxz6qakk0ztllq957wfh4n2g4qld6lum",
+    "value": {
+      "": {
+        "": "9997290964"
+      },
+      "d18b0b8c52f49ed7ed2c00eb770469d3ec7a3cafdaad2ec7ac31a048": {
+        "44434c2043415244414e4f204e4654": "1",
+        "5465737420546f6b656e": "1"
+      }
+    }
+  }
+}

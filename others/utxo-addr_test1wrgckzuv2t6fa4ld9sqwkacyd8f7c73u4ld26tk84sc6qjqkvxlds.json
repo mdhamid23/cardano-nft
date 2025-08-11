@@ -1,0 +1,33 @@
+[
+  {
+    "utxoRef": {
+      "id": "382bc285f6c47cacd4d8eb9aa1b8e254a2b86a02249e46eeb18e1329afb22f6d",
+      "index": 0
+    },
+    "resolved": {
+      "address": "addr_test1wrgckzuv2t6fa4ld9sqwkacyd8f7c73u4ld26tk84sc6qjqkvxlds",
+      "value": {
+        "": {
+          "": "2000000"
+        }
+      },
+      "datum": {
+        "constr": 0,
+        "fields": [
+          {
+            "int": "1111"
+          },
+          {
+            "int": "2222"
+          },
+          {
+            "int": "3333"
+          },
+          {
+            "bytes": "00d2dc4fbf2d58bb85bfca111094bff5a123d0ce3c5b6684bab4b7afdef5c46adc2864695a885ea3093e61681db59e25ffe02d3ce4deb3522a"
+          }
+        ]
+      }
+    }
+  }
+]
